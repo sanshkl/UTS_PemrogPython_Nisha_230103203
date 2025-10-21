@@ -1,0 +1,4 @@
+2025-10-21 15:11:30,865 - INFO - Program dimulai.
+2025-10-21 15:11:30,866 - INFO - Berhasil menulis file presensi.csv
+2025-10-21 15:11:30,879 - INFO - Berhasil membaca CSV dan menyimpan ringkasan.json
+2025-10-21 15:11:30,879 - INFO - Program selesai dijalankan.
